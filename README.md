@@ -78,12 +78,10 @@ A command-line file organizer built with Rust.
 <div align="center">
 
 <!-- GitHub Statistics -->
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shon4706&show_icons=true&hide_border=true&bg_color=071A12&title_color=4ADE80&text_color=C8D8CE&icon_color=4ADE80&include_all_commits=true&cache_seconds=86400" alt="GitHub Statistics" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=shon4706&show_icons=true&hide_border=true&bg_color=071A12&title_color=4ADE80&text_color=C8D8CE&icon_color=4ADE80&include_all_commits=true" alt="GitHub Statistics" />
 
 <!-- Most Used Languages -->
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shon4706&layout=compact&hide_border=true&bg_color=071A12&title_color=4ADE80&text_color=C8D8CE&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shon4706&layout=compact&hide_border=true&bg_color=071A12&title_color=4ADE80&text_color=C8D8CE&langs_count=8" alt="Most Used Languages" />
 
 <br/><br/>
 
